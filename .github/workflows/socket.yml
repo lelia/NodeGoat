@@ -23,6 +23,8 @@ jobs:
           socket_security_api_key: ${{ secrets.SOCKET_SECURITY_API_KEY }}
           use_custom_sast_rules: true
           javascript_sast_enabled: 'true'
+          secret_scanning_enabled: 'true'
+          console_tabular_enabled: 'true'
           pr_comment_links_enabled: 'true'
           pr_comment_collapse_enabled: 'true'
           pr_comment_collapse_non_critical: 'true'
