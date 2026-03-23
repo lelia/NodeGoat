@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v4
       
       - name: Run Socket Basics
-        uses: SocketDev/socket-basics@9467be6de4909f255601643df93b9dd8be439a21
+        uses: SocketDev/socket-basics@933940968bf73a35a63d5594e78a27d0b2a8c2d3 # v2.0.2
         env:
           GITHUB_PR_NUMBER: ${{ github.event.pull_request.number || github.event.issue.number }}
         with:
@@ -22,6 +22,9 @@ jobs:
           socket_org: ${{ secrets.SOCKET_ORG }}
           socket_security_api_key: ${{ secrets.SOCKET_SECURITY_API_KEY }}
           use_custom_sast_rules: true
+          javascript_sast_enabled: 'true'
+          secret_scanning_enabled: 'true'
+          console_tabular_enabled: 'true'
           pr_comment_links_enabled: 'true'
           pr_comment_collapse_enabled: 'true'
           pr_comment_collapse_non_critical: 'true'
